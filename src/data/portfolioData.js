@@ -16,6 +16,19 @@ import dentalzThumbnail from '../../assets/dentalz-thumbnail.webp';
 import dentalzPreview from '../../assets/dentalz-preview.webp';
 import dentalzPreviewPhone from '../../assets/dentalz-preview-phone.webp';
 
+import dockerIcon from '../../assets/icons/docker-svgrepo-com.svg';
+import expressIcon from '../../assets/icons/express-svgrepo-com.svg';
+import githubIcon from '../../assets/icons/github-142-svgrepo-com.svg';
+import htmlIcon from '../../assets/icons/html-5-svgrepo-com.svg';
+import javascriptIcon from '../../assets/icons/javascript-svgrepo-com.svg';
+import linuxIcon from '../../assets/icons/linux-svgrepo-com.svg';
+import nodeIcon from '../../assets/icons/nodejs02-svgrepo-com(1).svg';
+import postgresIcon from '../../assets/icons/postgresql-svgrepo-com.svg';
+import reactIcon from '../../assets/icons/react-svgrepo-com.svg';
+import tailwindIcon from '../../assets/icons/tailwind-css-svgrepo-com.svg';
+import typescriptIcon from '../../assets/icons/typescript-svgrepo-com.svg';
+import cssIcon from '../../assets/icons/css-3-svgrepo-com.svg';
+
 export const SITE_META = {
     firstName: 'Muzi',
     lastName: 'Dube',
@@ -137,7 +150,16 @@ export const SERVICES = [
 ];
 
 export const TECH_STACK = [
-    { id: 'html5', name: 'HTML5' },
-    { id: 'css3', name: 'CSS3' },
-    { id: 'javascript', name: 'JavaScript' },
+    { id: 'html5', name: 'HTML5', icon: htmlIcon },
+    { id: 'css3', name: 'CSS3', icon: cssIcon },
+    { id: 'javascript', name: 'JavaScript', icon: javascriptIcon },
+    { id: 'react', name: 'React', icon: reactIcon },
+    { id: 'typescript', name: 'TypeScript', icon: typescriptIcon },
+    { id: 'tailwind', name: 'Tailwind CSS', icon: tailwindIcon },
+    { id: 'node', name: 'Node.js', icon: nodeIcon },
+    { id: 'express', name: 'Express.js', icon: expressIcon },
+    { id: 'postgresql', name: 'PostgreSQL', icon: postgresIcon },
+    { id: 'docker', name: 'Docker', icon: dockerIcon },
+    { id: 'linux', name: 'Linux', icon: linuxIcon },
+    { id: 'github', name: 'GitHub', icon: githubIcon },
 ];

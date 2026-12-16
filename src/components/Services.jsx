@@ -1,6 +1,6 @@
 import React from 'react';
 import { SERVICES, TECH_STACK } from '../data/portfolioData';
-import { CheckIcon, TechStackIcon } from './Icons';
+import { CheckIcon } from './Icons';
 
 export function Services() {
     return (
@@ -46,7 +46,7 @@ export function Services() {
                         <div className="tech-stack-list">
                             {TECH_STACK.map((tech) => (
                                 <div key={tech.id} className="tech-pill">
-                                    <TechStackIcon id={tech.id} />
+                                    <img src={tech.icon} alt="" aria-hidden="true" />
                                     <span>{tech.name}</span>
                                 </div>
                             ))}
