@@ -452,7 +452,7 @@ ul {
     flex-wrap: wrap;
     gap: 0.22em;
     font-size: clamp(3.75rem, 7.6vw, 6.4rem);
-    font-weight: 800;
+    font-weight: 400;
     line-height: 0.92;
     letter-spacing: 0.01em;
 }
