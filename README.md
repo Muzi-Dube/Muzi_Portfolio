@@ -1,4 +1,4 @@
-# Hi, I'm Muzi 👋
+# Hi, I'm Muzi
 
 ### Frontend Developer | Building Practical, User-Centred Solutions
 
@@ -8,14 +8,14 @@ I enjoy taking ideas from concept to implementation, exploring how technology ca
 
 Rather than relying solely on frameworks and abstractions, I value understanding the fundamentals behind the tools I use.
 
-## 🛠️ Technologies & Tools
+## Technologies & Tools
 
 - **Languages:** HTML, CSS, JavaScript, TypeScript
 - **Frontend:** React, Tailwind CSS
 - **Tools:** Git, GitHub, Linux, Vite
 - **Currently Exploring:** Backend development, APIs, databases, and full-stack architecture.
 
-## 🚀 Featured Projects
+## Featured Projects
 
 | Project | Description |
 |---|---|
@@ -25,7 +25,7 @@ Rather than relying solely on frameworks and abstractions, I value understanding
 | **GradeX** | An academic performance and grade management application. |
 | **Avana** | A pricing and product discovery application. |
 
-## 🎯 What I'm Working Towards
+## What I'm Working Towards
 
 I'm particularly interested in the intersection of software engineering, product development, and data.
 
@@ -35,7 +35,7 @@ My current focus is on:
 - Understanding product analytics and user behaviour.
 - Building useful products that address real problems.
 
-## 🤝 Let's Connect
+## Let's Connect
 
 I'm always interested in connecting with developers, builders, and people working on interesting ideas.
 
