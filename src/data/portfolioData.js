@@ -27,10 +27,10 @@ export const SITE_META = {
     introKicker: 'Digital Craft & Engineering',
     introSummary:
         'Frontend developer crafting fast, accessible web experiences where considered design meets dependable business performance.',
-    email: '101muzi.io@gmail.com',
+    email: 'sakhumuzi511@gmail.com',
     phoneDisplay: '+268 7931 1799',
     phoneHref: 'tel:+26879311799',
-    githubUrl: 'https://github.com/MUZI101-DIY',
+    githubUrl: 'https://github.com/Muzi-Dube',
     linkedinUrl: 'https://www.linkedin.com/in/sakhumuzi-dube-566405356/',
     portrait: muziPortrait,
 };

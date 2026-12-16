@@ -452,7 +452,7 @@ ul {
     flex-wrap: wrap;
     gap: 0.22em;
     font-size: clamp(3.75rem, 7.6vw, 6.4rem);
-    font-weight: 400;
+    font-weight: 600;
     line-height: 0.92;
     letter-spacing: 0.01em;
 }
@@ -756,6 +756,41 @@ ul {
     display: flex;
     flex-direction: column;
     gap: 1.15rem;
+}
+
+.project-carousel-layout {
+    display: grid;
+    grid-template-columns: auto minmax(0, 1fr);
+    align-items: center;
+    gap: 1.75rem;
+}
+
+.project-count {
+    display: flex;
+    align-items: baseline;
+    gap: 0.35rem;
+    white-space: nowrap;
+}
+
+.project-count-current {
+    color: var(--ink);
+    font-size: clamp(3rem, 6vw, 5rem);
+    font-weight: 700;
+    line-height: 1;
+    letter-spacing: -0.07em;
+}
+
+.project-count-total {
+    color: var(--ink-subtle);
+    font-size: 0.9rem;
+    font-weight: 600;
+}
+
+.project-carousel-content {
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 0.85rem;
 }
 
 .project-carousel-viewport {
@@ -1505,6 +1540,19 @@ ul {
 
     .project-card.is-active {
         transform: scale(1.04);
+    }
+
+    .project-carousel-layout {
+        grid-template-columns: auto minmax(0, 1fr);
+        gap: 0.65rem;
+    }
+
+    .project-count-current {
+        font-size: clamp(2.2rem, 8vw, 3rem);
+    }
+
+    .project-count-total {
+        font-size: 0.72rem;
     }
 
     .about-content-container::before {

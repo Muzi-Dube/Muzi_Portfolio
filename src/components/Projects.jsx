@@ -158,72 +158,87 @@ export function Projects() {
                         aria-label="Featured projects carousel"
                         onKeyDown={handleKeyDown}
                     >
-                        <div
-                            ref={viewportRef}
-                            className="project-carousel-viewport"
-                            onPointerDown={handlePointerDown}
-                            onPointerUp={handlePointerUp}
-                            onPointerCancel={() => {
-                                pointerStartXRef.current = null;
-                            }}
-                        >
-                            <div
-                                className={`project-carousel-track${enableTransition ? ' has-transition' : ''}`}
-                                style={{ transform: `translate3d(${trackOffset}px, 0, 0)` }}
-                            >
-                                {PROJECTS.map((project, index) => {
-                                    const distance = Math.abs(index - activeIndex);
-                                    const isActive = distance === 0;
-                                    const stateClass = isActive
-                                        ? 'is-active'
-                                        : distance === 1
-                                          ? 'is-adjacent'
-                                          : 'is-distant';
-
-                                    return (
-                                        <button
-                                            key={project.id}
-                                            ref={(el) => {
-                                                cardRefs.current[index] = el;
-                                            }}
-                                            type="button"
-                                            className={`project-card ${stateClass}`}
-                                            aria-pressed={isActive}
-                                            onClick={() => setActiveIndex(index)}
-                                        >
-                                            <div className="project-thumbnail">
-                                                <img
-                                                    src={project.thumbnail}
-                                                    alt={`${project.name} thumbnail`}
-                                                    width="72"
-                                                    height="64"
-                                                />
-                                            </div>
-                                            <div className="thumbnail-title">
-                                                <span className="thumbnail-category">{project.category}</span>
-                                                <p className="thumbnail-name">{project.name}</p>
-                                            </div>
-                                        </button>
-                                    );
-                                })}
+                        <div className="project-carousel-layout">
+                            <div className="project-count" role="status" aria-live="polite">
+                                <span className="project-count-current">
+                                    {String(activeIndex + 1).padStart(2, '0')}
+                                </span>
+                                <span className="project-count-total">
+                                    / {String(PROJECTS.length).padStart(2, '0')}
+                                </span>
                             </div>
-                        </div>
 
-                        <div className="carousel-dots" role="tablist" aria-label="Select project slide">
-                            {PROJECTS.map((project, index) => {
-                                const isActive = index === activeIndex;
-                                return (
-                                    <button
-                                        key={project.id}
-                                        type="button"
-                                        role="tab"
-                                        aria-selected={isActive}
-                                        aria-label={`Show ${project.name}`}
-                                        className={`carousel-dot${isActive ? ' is-active' : ''}`}
-                                        onClick={() => setActiveIndex(index)}
-                                    />
-                                );
-                            })}
+                            <div
+                                className="project-carousel-content"
+                            >
+                                <div
+                                    ref={viewportRef}
+                                    className="project-carousel-viewport"
+                                    onPointerDown={handlePointerDown}
+                                    onPointerUp={handlePointerUp}
+                                    onPointerCancel={() => {
+                                        pointerStartXRef.current = null;
+                                    }}
+                                >
+                                    <div
+                                        className={`project-carousel-track${enableTransition ? ' has-transition' : ''}`}
+                                        style={{ transform: `translate3d(${trackOffset}px, 0, 0)` }}
+                                    >
+                                        {PROJECTS.map((project, index) => {
+                                            const distance = Math.abs(index - activeIndex);
+                                            const isActive = distance === 0;
+                                            const stateClass = isActive
+                                                ? 'is-active'
+                                                : distance === 1
+                                                  ? 'is-adjacent'
+                                                  : 'is-distant';
+
+                                            return (
+                                                <button
+                                                    key={project.id}
+                                                    ref={(el) => {
+                                                        cardRefs.current[index] = el;
+                                                    }}
+                                                    type="button"
+                                                    className={`project-card ${stateClass}`}
+                                                    aria-pressed={isActive}
+                                                    onClick={() => setActiveIndex(index)}
+                                                >
+                                                    <div className="project-thumbnail">
+                                                        <img
+                                                            src={project.thumbnail}
+                                                            alt={`${project.name} thumbnail`}
+                                                            width="72"
+                                                            height="64"
+                                                        />
+                                                    </div>
+                                                    <div className="thumbnail-title">
+                                                        <span className="thumbnail-category">{project.category}</span>
+                                                        <p className="thumbnail-name">{project.name}</p>
+                                                    </div>
+                                                </button>
+                                            );
+                                        })}
+                                    </div>
+                                </div>
+
+                                <div className="carousel-dots" role="tablist" aria-label="Select project slide">
+                                    {PROJECTS.map((project, index) => {
+                                        const isActive = index === activeIndex;
+                                        return (
+                                            <button
+                                                key={project.id}
+                                                type="button"
+                                                role="tab"
+                                                aria-selected={isActive}
+                                                aria-label={`Show ${project.name}`}
+                                                className={`carousel-dot${isActive ? ' is-active' : ''}`}
+                                                onClick={() => setActiveIndex(index)}
+                                            />
+                                        );
+                                    })}
+                                </div>
+                            </div>
                         </div>
                     </div>
                 </div>
